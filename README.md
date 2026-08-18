@@ -1,3 +1,5 @@
+
+
 # About
 
 #### 此项目是使用[quasar](https://quasar.dev/)，是桌面级的ssh和sftp客户端。
@@ -22,6 +24,8 @@
 
 
 ### 运行在本地
+
+> 需要 Node.js >= 10.18.1
 
 ```bash
 npm install
